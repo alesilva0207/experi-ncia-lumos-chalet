@@ -1,0 +1,8 @@
+
+{
+  "name": "Chalé Lumos Experience",
+  "description": "Uma experiência de reserva completa estilo Airbnb para o Chalé Lumos Experience, permitindo que hóspedes visualizem acomodações, escolham datas, simulem valores e finalizem o agendamento via WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
